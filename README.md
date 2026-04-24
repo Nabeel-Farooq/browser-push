@@ -13,17 +13,11 @@ This repository contains and explains all the necessary steps to configure web p
  * Opera 42+
  * Safari 10+
  
- This repository is 100% customizable and can be used as **Backend as a Service**. If you want to subscribe users to push notifications directly on your domain using the your own backend without relying on third party push notification services, [this](https://lahiiru.github.io/browser-push) will be a good start to build your web push notification system from scratch.
+ This repository is 100% customizable and can be used as **Backend as a Service**. If you want to subscribe users to push notifications directly on your domain using the your own backend without relying on third party push notification services
  
 ## Tutorial
 
-Visit Github page [Browser-push](https://lahiiru.github.io/browser-push) for guide lines.
-
 *(This tutorial is for technical people. **Prerequisite:** Programming knowledge, Ability to run maven java project, Javascript and HTML etc.)*
-
-## Presentation
-
-If you wish to present what you learnt from above tutorial, [this presentation](http://www.slideshare.net/LahiruJayakody2/web-push-notifications-for-your-webapp) will be helpful.
 
 ## Debug your app
 
@@ -44,4 +38,4 @@ Paste following code in your browser developer console after navigating to your 
  );
 ```
 ---
-lahiiru (at) gmail.com
+nabeelfarooq at gmail.com
